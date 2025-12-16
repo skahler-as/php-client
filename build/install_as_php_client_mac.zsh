@@ -71,11 +71,11 @@ if ! php -v | grep -q 'PHP 8'; then
       echo 'export PATH=~/homebrew/opt/curl/bin:$PATH' >> ~/.zshrc
       source ~/.zshrc
   fi
-  printf 'Installing PHP 8.4...\n'
-  brew install php@8.4
+  printf 'Installing PHP 8.5...\n'
+  brew install php@8.5
   wait
-  echo 'export PATH=~/homebrew/opt/php@8.4/bin:$PATH' >> ~/.zshrc
-  echo 'export PATH=~/homebrew/opt/php@8.4/sbin:$PATH' >> ~/.zshrc
+  echo 'export PATH=~/homebrew/opt/php@8.5/bin:$PATH' >> ~/.zshrc
+  echo 'export PATH=~/homebrew/opt/php@8.5/sbin:$PATH' >> ~/.zshrc
 else
   printf 'PHP 8 was already installed!\n'
 fi

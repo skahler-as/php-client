@@ -1,4 +1,4 @@
-[![PHP version](https://img.shields.io/badge/php-%3E%3D%208.1-8892BF.svg)](https://github.com/aerospike/php-client)
+[![PHP version](https://img.shields.io/badge/php-8.1--8.5-8892BF.svg)](https://github.com/aerospike/php-client)
 # Aerospike PHP 8 Client (v1.4.0)
 
 An [Aerospike](https://www.aerospike.com/) client library for PHP 8
@@ -12,7 +12,7 @@ This is the documentation for the Aerospike `PHP-Client`. The `PHP-Client` compr
 ## Dependencies
 ***NOTE:*** Any missing dependencies will be installed by the installation script
 
-* PHP (v8.1-8.4)
+* PHP (v8.1-8.5)
 * Cargo (Rust package manager)
 * Aerospike server
 * Linux or MacOS (Darwin)
@@ -20,7 +20,7 @@ This is the documentation for the Aerospike `PHP-Client`. The `PHP-Client` compr
 * rustc (Rust compiler) >= v1.74
 * Go Toolchain [Go Toolchains - The Go Programming Language](https://go.dev/doc/toolchain)
 * Protobuf Compiler [protoc-gen-go command - google.golang.org/protobuf/cmd/protoc-gen-go - Go Packages](https://pkg.go.dev/google.golang.org/protobuf/cmd/protoc-gen-go)
-* ext-php-rs (PHP extension) v0.13.1 [github repository link](https://github.com/davidcole1340/ext-php-rs/tree/master)
+* ext-php-rs (PHP extension) v0.14 [github repository link](https://github.com/davidcole1340/ext-php-rs/tree/master)
 
 ## Build & Installation
 There are 2 ways to build and install the `PHP-Client`:

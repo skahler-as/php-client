@@ -52,7 +52,11 @@ pwd
 #install PHP 8 if needed
 if ! php -v | grep -q 'PHP 8'; then
   printf 'PHP 8 was not installed.\n'
-  if apt-cache search php8.4 | grep -q 'php8.4'; then
+  if apt-cache search php8.5 | grep -q 'php8.5'; then
+    printf 'Installing PHP 8.5...\n'
+    apt -y install php8.5
+    wait
+  elif apt-cache search php8.4 | grep -q 'php8.4'; then
     printf 'Installing PHP 8.4...\n'
     apt -y install php8.4
     wait
