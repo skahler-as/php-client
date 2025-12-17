@@ -10,7 +10,7 @@ crate-type = ["cdylib"]
 [dependencies]
 version-compare = "0.2.0"
 ordered-float = { version = "3", default-features = false }
-ext-php-rs = "0.15.2"
+ext-php-rs = { git = "https://github.com/davidcole1340/ext-php-rs.git", branch = "master" }
 colored = "2.0.0"
 hex = "0.4"
 log = "0.4"
